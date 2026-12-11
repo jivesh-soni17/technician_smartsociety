@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="19529" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19519"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="135" id="KGk-i7-Jjw" customClass="MyAssetsCell" customModule="TechnicianFincasys" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="446" height="135"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="446" height="135"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="7gC-6l-ygL">
+                        <rect key="frame" x="8" y="5" width="430" height="125"/>
+                        <subviews>
+                            <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="zdV-hD-2na">
+                                <rect key="frame" x="8" y="25" width="75" height="75"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="close_complain" translatesAutoresizingMaskIntoConstraints="NO" id="jEc-N7-hoN">
+                                        <rect key="frame" x="0.0" y="0.0" width="75" height="75"/>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="jEc-N7-hoN" firstAttribute="leading" secondItem="zdV-hD-2na" secondAttribute="leading" id="IzV-PB-XxZ"/>
+                                    <constraint firstAttribute="bottom" secondItem="jEc-N7-hoN" secondAttribute="bottom" id="Oyh-65-ehZ"/>
+                                    <constraint firstItem="jEc-N7-hoN" firstAttribute="top" secondItem="zdV-hD-2na" secondAttribute="top" id="PJ8-fj-bRa"/>
+                                    <constraint firstAttribute="width" constant="75" id="SDJ-Gd-Ig3"/>
+                                    <constraint firstAttribute="height" constant="75" id="Y5p-aP-LQq"/>
+                                    <constraint firstAttribute="trailing" secondItem="jEc-N7-hoN" secondAttribute="trailing" id="rDI-Wf-Wmd"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="37.5"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                        <real key="value" value="1"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                        <color key="value" name="primaryColor"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" alignment="top" translatesAutoresizingMaskIntoConstraints="NO" id="ihl-8h-Y9F">
+                                <rect key="frame" x="91" y="8" width="331" height="109"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Mobile" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="CHV-RU-95C">
+                                        <rect key="frame" x="0.0" y="0.0" width="331" height="27.5"/>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="14"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Mobile" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="IIe-In-RQn">
+                                        <rect key="frame" x="0.0" y="27.5" width="331" height="27"/>
+                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="14"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Real me" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Bx2-Ic-Bsa">
+                                        <rect key="frame" x="0.0" y="54.5" width="331" height="27.5"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Ahmedabad" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="BTP-4a-4Pe">
+                                        <rect key="frame" x="0.0" y="82" width="331" height="27"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="trailing" secondItem="Bx2-Ic-Bsa" secondAttribute="trailing" id="FEA-IS-nyM"/>
+                                    <constraint firstAttribute="trailing" secondItem="IIe-In-RQn" secondAttribute="trailing" id="Tvt-VL-LFw"/>
+                                    <constraint firstAttribute="trailing" secondItem="CHV-RU-95C" secondAttribute="trailing" id="o75-qM-wRR"/>
+                                    <constraint firstAttribute="trailing" secondItem="BTP-4a-4Pe" secondAttribute="trailing" id="s9Z-yj-ufC"/>
+                                </constraints>
+                            </stackView>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="YKy-Zd-yOS">
+                                <rect key="frame" x="395" y="0.0" width="35" height="35"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Arrow" translatesAutoresizingMaskIntoConstraints="NO" id="vhX-Pf-xRh">
+                                        <rect key="frame" x="6" y="6" width="23" height="23"/>
+                                        <color key="tintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    </imageView>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="rtM-O5-5fM">
+                                        <rect key="frame" x="0.0" y="0.0" width="35" height="35"/>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <color key="tintColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain"/>
+                                    </button>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="35" id="0sl-J6-CKw"/>
+                                    <constraint firstAttribute="width" constant="35" id="43y-bZ-3TJ"/>
+                                    <constraint firstItem="vhX-Pf-xRh" firstAttribute="leading" secondItem="YKy-Zd-yOS" secondAttribute="leading" constant="6" id="5x1-Sw-rO2"/>
+                                    <constraint firstItem="rtM-O5-5fM" firstAttribute="leading" secondItem="YKy-Zd-yOS" secondAttribute="leading" id="Sck-ac-qEi"/>
+                                    <constraint firstAttribute="bottom" secondItem="vhX-Pf-xRh" secondAttribute="bottom" constant="6" id="Sqw-C9-WxW"/>
+                                    <constraint firstItem="rtM-O5-5fM" firstAttribute="top" secondItem="YKy-Zd-yOS" secondAttribute="top" id="cPY-0q-1WT"/>
+                                    <constraint firstItem="vhX-Pf-xRh" firstAttribute="top" secondItem="YKy-Zd-yOS" secondAttribute="top" constant="6" id="d7r-DK-cHn"/>
+                                    <constraint firstAttribute="trailing" secondItem="vhX-Pf-xRh" secondAttribute="trailing" constant="6" id="h4c-Pr-Hij"/>
+                                    <constraint firstAttribute="bottom" secondItem="rtM-O5-5fM" secondAttribute="bottom" id="ix1-G7-0ex"/>
+                                    <constraint firstAttribute="trailing" secondItem="rtM-O5-5fM" secondAttribute="trailing" id="yxl-3i-BDU"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="zdV-hD-2na" firstAttribute="leading" secondItem="7gC-6l-ygL" secondAttribute="leading" constant="8" id="2yD-J2-Lwi"/>
+                            <constraint firstItem="zdV-hD-2na" firstAttribute="centerY" secondItem="7gC-6l-ygL" secondAttribute="centerY" id="DUB-cH-938"/>
+                            <constraint firstAttribute="trailing" secondItem="YKy-Zd-yOS" secondAttribute="trailing" id="I2p-Se-fRG"/>
+                            <constraint firstAttribute="bottom" secondItem="ihl-8h-Y9F" secondAttribute="bottom" constant="8" id="IxK-Wb-NoT"/>
+                            <constraint firstAttribute="trailing" secondItem="ihl-8h-Y9F" secondAttribute="trailing" constant="8" id="JE7-3z-k8k"/>
+                            <constraint firstItem="ihl-8h-Y9F" firstAttribute="leading" secondItem="zdV-hD-2na" secondAttribute="trailing" constant="8" id="LnB-z5-r51"/>
+                            <constraint firstItem="YKy-Zd-yOS" firstAttribute="top" secondItem="7gC-6l-ygL" secondAttribute="top" id="NZn-gu-QN8"/>
+                            <constraint firstItem="ihl-8h-Y9F" firstAttribute="top" secondItem="7gC-6l-ygL" secondAttribute="top" constant="8" id="aQy-h0-4xZ"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="trailing" secondItem="7gC-6l-ygL" secondAttribute="trailing" constant="8" id="EKV-7c-93W"/>
+                    <constraint firstItem="7gC-6l-ygL" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="5" id="ToE-gH-lGw"/>
+                    <constraint firstItem="7gC-6l-ygL" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="8" id="tBy-AH-XPD"/>
+                    <constraint firstAttribute="bottom" secondItem="7gC-6l-ygL" secondAttribute="bottom" constant="5" id="un7-OQ-hGg"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="btnNext" destination="rtM-O5-5fM" id="wdJ-ua-ljx"/>
+                <outlet property="imgProduct" destination="jEc-N7-hoN" id="hLV-Qq-oii"/>
+                <outlet property="lblBrand" destination="Bx2-Ic-Bsa" id="tay-Qf-eEP"/>
+                <outlet property="lblLocation" destination="BTP-4a-4Pe" id="XrM-8f-lN5"/>
+                <outlet property="lblName" destination="CHV-RU-95C" id="hzJ-Qe-TtO"/>
+                <outlet property="lblType" destination="IIe-In-RQn" id="zSa-20-ngG"/>
+            </connections>
+            <point key="canvasLocation" x="223.18840579710147" y="128.23660714285714"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="Arrow" width="64" height="64"/>
+        <image name="close_complain" width="313" height="311"/>
+        <namedColor name="primaryColor">
+            <color red="0.40799999237060547" green="0.18000000715255737" blue="0.49000000953674316" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

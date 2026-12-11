@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="19529" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19519"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="CategoryCell" customModule="TechnicianFincasys" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="391" height="63"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="391" height="63"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="dBk-Oo-lBJ">
+                        <rect key="frame" x="4" y="4" width="383" height="55"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Cleaning" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DnI-8N-YxW">
+                                <rect key="frame" x="0.0" y="0.0" width="383" height="55"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <color key="textColor" name="primaryColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" name="primaryColor_home"/>
+                        <constraints>
+                            <constraint firstItem="DnI-8N-YxW" firstAttribute="leading" secondItem="dBk-Oo-lBJ" secondAttribute="leading" id="7Eb-6K-feF"/>
+                            <constraint firstItem="DnI-8N-YxW" firstAttribute="top" secondItem="dBk-Oo-lBJ" secondAttribute="top" id="Jz4-qn-w47"/>
+                            <constraint firstAttribute="bottom" secondItem="DnI-8N-YxW" secondAttribute="bottom" id="KsX-WI-GHu"/>
+                            <constraint firstAttribute="trailing" secondItem="DnI-8N-YxW" secondAttribute="trailing" id="fpV-u6-cTu"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="dBk-Oo-lBJ" secondAttribute="bottom" constant="4" id="9J2-cM-EAe"/>
+                <constraint firstAttribute="trailing" secondItem="dBk-Oo-lBJ" secondAttribute="trailing" constant="4" id="D25-nF-Hkl"/>
+                <constraint firstItem="dBk-Oo-lBJ" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="4" id="bcJ-1C-ZZv"/>
+                <constraint firstItem="dBk-Oo-lBJ" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="4" id="hgW-jQ-C4r"/>
+            </constraints>
+            <size key="customSize" width="391" height="63"/>
+            <connections>
+                <outlet property="lblCategory" destination="DnI-8N-YxW" id="8PM-M4-Ght"/>
+            </connections>
+            <point key="canvasLocation" x="378.98550724637687" y="118.86160714285714"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <namedColor name="primaryColor">
+            <color red="0.40799999237060547" green="0.18000000715255737" blue="0.49000000953674316" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="primaryColor_home">
+            <color red="0.9440000057220459" green="0.92799997329711914" blue="0.94599997997283936" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>
